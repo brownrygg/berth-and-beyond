@@ -229,3 +229,31 @@ html:not(.motion){scroll-behavior:auto}html:not(.motion) *{transition:none!impor
 .sheet{position:relative}.sheet.leaving{position:absolute;inset:0;background:#123a6b}
 @media(max-width:700px){.slider{gap:6px}.arrow{width:44px;height:44px}.coast button{padding-inline:14px}}
 .pin.bl span{left:auto;right:-6px;top:14px}
+
+/* Links to the guides */
+.guides{padding-bottom:clamp(72px,9vw,128px)}
+.guides ul{list-style:none;margin:32px 0 36px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 64px}
+.guides li{border-bottom:1.5px solid #b9cbdc}.guides li a{display:block;padding:18px 0;font-weight:600;font-size:1.375rem;line-height:1.25;text-decoration:none}.guides li a:hover{text-decoration:underline}
+@media(max-width:700px){.guides ul{grid-template-columns:minmax(0,1fr)}}
+
+/* Hero: Zlatni Rat from the air, the copy over deep water on the left. The crew photo is the band further down. */
+.band img{aspect-ratio:2752/1196;object-fit:cover}
+.hero img{object-position:60% 50%}
+.hero::after{background:linear-gradient(#0c2a5299,#0c2a5200 130px),linear-gradient(90deg,#0c2a52cc,#0c2a529e max(41%,50% - 50px),#0c2a5200 max(64%,50% + 260px))}
+@media(min-width:961px){
+  .hero{min-height:clamp(640px,100svh,1080px)}
+  .pitch{margin-block:auto;padding-block:16px clamp(90px,17svh,190px)}
+  .pitch h1{font-size:clamp(2.9rem,5vw,4.6rem)}.pitch>p{max-width:25em;margin-block:22px 28px}
+}
+@media(max-width:960px){
+  .hero{min-height:0}.hero picture{top:0;height:auto}
+  .hero img{position:static;display:block;height:auto;aspect-ratio:1.6;object-position:100% 0;-webkit-mask:linear-gradient(#000 66%,#0000 97%);mask:linear-gradient(#000 66%,#0000 97%)}
+  .hero::after{display:block;background:linear-gradient(#0c2a52b8,#0c2a5200 110px)}
+  .pitch{margin:calc(62.5vw - 150px) auto 0;padding-block:0 56px}.pitch>p{max-width:33em}
+}
+@media(max-width:700px){
+  .hero img{aspect-ratio:1200/1005}
+  .pitch{margin-top:calc(83.7vw - 132px);padding-bottom:40px}
+  .band img{aspect-ratio:1200/1005}
+}
+@media(min-width:961px) and (max-width:1200px){.pitch>p{max-width:18.5em}}

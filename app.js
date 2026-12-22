@@ -51,7 +51,7 @@ const COAST = {
     ['Mon','komiza','vis','Round the top of Vis'],
     ['Tue','vis','palmizana','Into the Pakleni islands'],
     ['Wed','palmizana','starigrad','Deep inlet on the north side of Hvar']],
-    calm:[['Thu','starigrad','bol','Swim at Zlatni Rat, the beach at the top of this page'],['Fri','bol','split','Back to base']],
+    calm:[['Thu','starigrad','bol','Swim at Zlatni Rat, the beach pictured further down this page'],['Fri','bol','split','Back to base']],
     turn:[['Thu','starigrad','milna','Tucked into the west end of Brač'],['Fri','milna','split','A shorter run home']],
     say:['Settled forecast, so Thursday goes to Bol and Zlatni Rat as planned.',"Jugo is a southeasterly, and Bol faces south. Thursday moves to Milna's sheltered inlet, which also cuts Friday's sail home by more than half. The rest of the week stays as it was."]},
   dubrovnik:{name:'Dubrovnik',wind:'Jugo',days:[
