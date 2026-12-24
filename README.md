@@ -9,6 +9,10 @@ Static one-page site: `index.html`, `style.css`, `app.js`, `chart-data.js`, `ass
 - Coast slider and sample weeks: `COAST` and `NAMES` in `app.js`. A new stop also needs a route in `chart-data.js`.
 - Coastline in `chart-data.js` is (c) OpenStreetMap contributors (ODbL). Keep the credit under the chart.
 
+## Photos
+
+The coast photos are the owners' own drone shots, exported without location data. `founders.webp` is the portrait they supplied. Only name a place in alt text if it is certain.
+
 ## Guides (blog)
 
 Write or edit posts in `content/*.md`, then run `node build.js`. It rebuilds `blog/`, `sitemap.xml` and the guide list in `llms.txt`. Don't edit files in `blog/` by hand. Park prices and rules in the posts are for the 2026 season (Telašćica: 2025), so review them each spring.

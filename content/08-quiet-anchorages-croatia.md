@@ -1,8 +1,8 @@
 title: Quiet Anchorages in Croatia Away From Crowds
 h1: Quiet anchorages in Croatia, and how to find your own
 desc: Where to find quiet anchorages in Croatia, from Šćedro to Lastovo, the current anchoring rules, and how to choose a bay that will be calm all night.
-image: tier-cove
-alt: Yacht at anchor in a small rocky cove with clear turquoise water
+image: cove
+alt: One catamaran alone in a round, wooded cove
 card: Quiet bays
 related: croatia-winds-bura-jugo-maestral, dubrovnik-sailing-itinerary-mljet-lastovo, book-berth-croatia-summer
 

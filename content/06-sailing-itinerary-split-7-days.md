@@ -1,8 +1,8 @@
 title: 7-Day Sailing Itinerary From Split, Croatia
 h1: A 7-day sailing itinerary from Split
 desc: A relaxed one-week sailing route from Split: Šolta, Vis, the Pakleni islands, Hvar and Brač, with distances, stops and a plan B for each kind of wind.
-image: zlatni-rat-1440
-alt: Zlatni Rat beach on Brač from the air
+image: stiniva
+alt: Stiniva cove on Vis from the air
 card: A week from Split
 related: croatia-winds-bura-jugo-maestral, konobas-with-moorings-croatia, quiet-anchorages-croatia
 

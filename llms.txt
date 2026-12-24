@@ -1,16 +1,25 @@
 # Berth & Beyond Croatia
 
-> Sailing concierge for bareboat crews in Croatia. Local sailors in Split plan the route, watch the weather, and arrange berths and restaurants, while the customer stays skipper of their own boat. Packages start at €400 per week, per boat.
+> Sailing concierge for bareboat crews in Croatia. Vedran Buble and Jinglun Li, a couple based in Split, plan the route, watch the weather, and arrange berths and restaurants, while the customer stays skipper of their own boat. Packages start at €400 per week, per boat.
 
-Berth & Beyond is for people who have chartered, or plan to charter, a sailing boat in Croatia without a hired skipper. The team supports them from shore. It does not put a skipper on board, and the customer always makes the final decision at sea.
+Berth & Beyond is for people who have chartered, or plan to charter, a sailing boat in Croatia without a hired skipper. Berth & Beyond supports them from shore. It does not own, charter or represent any yacht, fleet or marina, and is not paid by any charter company or marina. It does not put a skipper on board, and the customer always makes the final decision at sea.
 
 ## Packages
 
 Prices are per boat, not per person.
 
-- Custom Itinerary, €400 per week, fixed: a complete route for the crew's dates and distances, quiet coves and swim stops, and a backup route for bad weather. Planning only.
-- Voyage Support, €900 per week (recommended): everything in Custom Itinerary, plus a captain on call by WhatsApp or phone for the whole voyage, the plan reworked when the weather changes, and a named contact for every marina and buoy field on the route.
-- Full Service, from €1,500 per week: everything in Voyage Support, plus every berth reserved, restaurant tables booked, and excursions and private events arranged.
+- Custom Itinerary, €400 per week: a complete route for the crew's dates and distances, quiet coves and swim stops, and a backup route for bad weather. Planning only.
+- Voyage Support, €900 per week (recommended): everything in Custom Itinerary, plus a captain on call by WhatsApp or phone for the whole voyage, the plan reworked when the weather changes, and a named contact for every marina and buoy field on the route, with a specific phone number for each marina when the route is planned. If a marina is full there is a plan B, and where needed a plan C and D.
+- Full Service, from €1,500 per week: everything in Voyage Support, plus berths reserved in advance where feasible, restaurant tables booked, and excursions and private events arranged. The final price depends on the services requested.
+
+Marina and mooring fees are paid directly to the marina and are not part of the fee.
+
+## Who runs it
+
+- Vedran Buble, co-founder, route design and voyage oversight: born in Split, professional skipper for 15 years, Yacht Master A licence for vessels up to 100 GT.
+- Jinglun Li, co-founder, client relations and operations: first point of contact, sailing alongside Vedran since 2021.
+
+Operated by FACAI, obrt za trgovinu i usluge. Owner: Jinglun Li. Dubrovačka 53, 21000 Split, Croatia.
 
 ## Where
 
@@ -49,6 +58,6 @@ Rated 5.0 on Google: [Berth & Beyond on Google Maps](https://www.google.com/maps
 
 ## Contact
 
-- [See your price and send an inquiry](https://berthandbeyond.com/#quote)
+- [Get a quote](https://berthandbeyond.com/#quote)
 - [WhatsApp +385 97 618 5700](https://wa.me/385976185700)
 - [berthandbeyond@gmail.com](mailto:berthandbeyond@gmail.com)

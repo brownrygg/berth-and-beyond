@@ -1,8 +1,8 @@
 title: Sailing Croatia With Local Contacts: What Changes
 h1: What changes when you know a local on the Croatian coast
 desc: Berths, tables, weather calls and honest advice: how local contacts help bareboat crews in Croatia, and what they can and can't do for you.
-image: helm
-alt: Hands on the wheel of a sailing yacht near a rocky island
+image: hvar-cove
+alt: Yachts and a catamaran anchored in a rocky cove on Hvar
 card: Know a local
 related: book-berth-croatia-summer, konobas-with-moorings-croatia, bareboat-or-skippered-croatia
 

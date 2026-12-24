@@ -1,8 +1,8 @@
 title: Konobas With Moorings in Croatia: How It Works
 h1: Konobas with moorings: how to eat well and sleep there too
 desc: How restaurant moorings work in Croatia: calling ahead, ordering peka, what's expected of you, and the questions to ask before you tie up for the night.
-image: tier-table
-alt: Table set for dinner beside the water at dusk
+image: line-ashore
+alt: Catamaran in turquoise water with a line tied to the rocks
 card: Dinner with a mooring
 related: book-berth-croatia-summer, kornati-sailing-guide, sailing-croatia-local-contacts
 

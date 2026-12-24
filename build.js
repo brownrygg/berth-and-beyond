@@ -1,11 +1,11 @@
 // Builds blog/ from content/*.md, and updates sitemap.xml and llms.txt. Run: node build.js
 const fs = require('fs'), path = require('path'), crypto = require('crypto');
 process.chdir(__dirname);
-const SITE = 'https://berthandbeyond.com/', DATE = '2026-12-22';
+const SITE = 'https://berthandbeyond.com/', DATE = '2026-12-22', EDITED = '2026-12-24';
 const read = f => fs.readFileSync(f,'utf8');
 const esc = s => s.replace(/&(?!\w+;)/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const nice = d => new Date(d+'T12:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
-const SIZE = {helm:[1000,1241],'tier-yacht':[900,600],'open-sea':[2200,933],'tier-table':[900,600],'tier-cove':[900,600],'zlatni-rat-1440':[1440,810],'crew-small':[1000,627],couple:[1100,825]};
+const SIZE = {'hvar-cove':[1600,900],korcula:[1400,933],catamaran:[2200,933],'line-ashore':[1400,934],stiniva:[1600,900],cove:[1400,933],plocica:[1600,900],'lighthouse-1600':[1600,695],'islets-1600':[1600,900],paddleboard:[1100,825]};
 
 // Route maps come from the same data as the chart on the home page
 const src = read('app.js'), {NAMES,COAST} = new Function(src.slice(src.indexOf('const NAMES'),src.indexOf('const ORDER'))+'return {NAMES,COAST}')();
@@ -36,14 +36,14 @@ function markdown(text){
 }
 
 const posts = fs.readdirSync('content').filter(f=>f.endsWith('.md')).sort().map(f=>{
-  const t = read('content/'+f), cut = t.indexOf('\n\n'), p = {slug:f.replace(/^\d+-|\.md$/g,''),date:DATE};
+  const t = read('content/'+f), cut = t.indexOf('\n\n'), p = {slug:f.replace(/^\d+-|\.md$/g,''),date:EDITED};
   for (const l of t.slice(0,cut).split('\n')) { const i = l.indexOf(':'); p[l.slice(0,i)] = l.slice(i+1).trim(); }
   const [body,faq=''] = t.slice(cut).split('\n## FAQ\n');
   return {...p,body,region:(body.match(/\[map:(\w+)\]/)||[])[1],faq:faq.split(/^### /m).slice(1).map(q=>{const i=q.indexOf('\n');return [q.slice(0,i).trim(),q.slice(i).trim()]}),related:p.related.split(',').map(s=>s.trim())};
 });
 const slugs = new Set(posts.map(p=>p.slug)), by = Object.fromEntries(posts.map(p=>[p.slug,p]));
 const hash = f => crypto.createHash('sha1').update(read(f)).digest('hex').slice(0,8);
-const logo = read('index.html').match(/<a class="brand"[^>]*>(<svg[\s\S]*?<\/svg>)/)[1];
+const LEGAL = read('index.html').match(/<address>[\s\S]*?<\/address>/)[0].replace(/ & /g,' &amp; ');
 const WA = read('index.html').match(/https:\/\/wa\.me\/[^"]+/)[0];
 
 function page({title,desc,url,up,image,head='',ld,main}){
@@ -71,11 +71,11 @@ function page({title,desc,url,up,image,head='',ld,main}){
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="bar"><nav class="wrap" aria-label="Main"><a class="brand" href="${up}">${logo}Berth &amp; Beyond</a><div class="links"><a href="${up}#packages">Packages</a><a href="${up}#reviews">Reviews</a><a href="${up}blog/">Guides</a></div><a class="btn small" href="${up}#quote">See your price</a></nav></header>
+<header class="bar"><nav class="wrap" aria-label="Main"><a class="brand" href="${up}"><img src="${up}assets/mark.svg" width="40" height="35" alt="">Berth &amp; Beyond</a><div class="links"><a href="${up}#packages">Packages</a><a href="${up}#reviews">Reviews</a><a href="${up}blog/">Guides</a></div><a class="btn small" href="${up}#quote">Get a quote</a></nav></header>
 <main id="main">
 ${main}
 </main>
-<footer class="foot plain"><div class="wrap"><p class="big">Sail solo, not alone.</p><div><a href="${up}#quote">See your price</a><a href="${up}blog/">All guides</a><a href="${WA}" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:berthandbeyond@gmail.com">berthandbeyond@gmail.com</a><span>© Berth and Beyond, Split, Croatia. Some photos are illustrative.</span></div></div></footer>
+<footer class="foot plain"><div class="wrap"><p class="big">Sail solo, not alone.</p><div><a href="${up}#quote">Get a quote</a><a href="${up}blog/">All guides</a><a href="${WA}" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:berthandbeyond@gmail.com">berthandbeyond@gmail.com</a></div>${LEGAL}</div></footer>
 </body>
 </html>
 `;
@@ -95,7 +95,7 @@ ${markdown(p.body)}
 <h2 id="faq">Common questions</h2>
 ${p.faq.map(([q,a])=>`<h3>${inline(q)}</h3>\n${markdown(a)}`).join('\n')}
 </div>
-<aside class="ask"><div class="wrap"><h2>Sail it yourself, with a local behind you.</h2><p>Tell us your dates and your boat. We'll plan the route, watch the weather and call the people we know. From €400 a week, per boat.</p><div class="acts"><a class="btn" href="${up}#quote">See your price</a><a class="btn ghost" href="${WA}" target="_blank" rel="noopener">Ask on WhatsApp</a></div></div></aside>
+<aside class="ask"><div class="wrap"><h2>Sail it yourself, with a local behind you.</h2><p>Tell us your dates and your boat. We'll plan the route, watch the weather and call the people we know. From €400 a week, per boat.</p><div class="acts"><a class="btn" href="${up}#quote">Get a quote</a><a class="btn ghost" href="${WA}" target="_blank" rel="noopener">Ask on WhatsApp</a></div></div></aside>
 <nav class="wrap more" aria-label="Related guides"><h2>Read next</h2><ul>${p.related.map(s=>{const r=by[s]; if(!r) throw Error(p.slug+' related '+s); return `<li><a href="../${s}/">${esc(r.h1)}</a><p>${esc(r.desc)}</p></li>`}).join('')}</ul></nav>
 </article>`;
   const ld = [{'@type':'BlogPosting',headline:p.h1,description:p.desc,image:`${SITE}assets/${p.image}.webp`,datePublished:DATE,dateModified:p.date,inLanguage:'en',wordCount:words,mainEntityOfPage:SITE+url,author:{'@id':SITE+'#business'},publisher:{'@id':SITE+'#business'}},org,crumbs(['Home',''],['Sailing guides','blog/'],[p.h1,url]),
@@ -110,10 +110,10 @@ const main = `<div class="post"><header class="wrap"><h1>Sailing guides to the C
 <section class="wrap routes"><h2>Week-long routes, north to south</h2><ul>${routes.map(p=>`<li><a href="${p.slug}/">${map(p.region,false)}<b>${esc(p.h1)}</b></a></li>`).join('')}</ul></section>
 <section class="wrap more"><h2>Before you go, and once you're there</h2><ul>${know.map(p=>`<li><a href="${p.slug}/">${esc(p.h1)}</a><p>${esc(p.desc)}</p></li>`).join('')}</ul></section></div>`;
 const intro = 'Free sailing guides to Croatia from Berth & Beyond in Split: 7-day routes, winds, berths, konobas with moorings, quiet anchorages and charter licences.';
-fs.writeFileSync('blog/index.html',page({title:'Croatia Sailing Guides: Routes, Winds and Berths',desc:intro,url:'blog/',up:'../',image:'zlatni-rat-1440.webp',main,
+fs.writeFileSync('blog/index.html',page({title:'Croatia Sailing Guides: Routes, Winds and Berths',desc:intro,url:'blog/',up:'../',image:'islets-1600.webp',main,
   ld:[{'@type':'Blog','@id':SITE+'blog/',name:'Sailing guides to the Croatian coast',url:SITE+'blog/',publisher:{'@id':SITE+'#business'},blogPost:posts.map(p=>({'@type':'BlogPosting',headline:p.h1,url:`${SITE}blog/${p.slug}/`,datePublished:DATE}))},org,crumbs(['Home',''],['Sailing guides','blog/'])]}));
 
-fs.writeFileSync('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['','blog/',...posts.map(p=>`blog/${p.slug}/`)].map(u=>`  <url><loc>${SITE}${u}</loc><lastmod>${by[u.slice(5,-1)]?.date||DATE}</lastmod></url>`).join('\n')}\n</urlset>\n`);
+fs.writeFileSync('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['','blog/',...posts.map(p=>`blog/${p.slug}/`)].map(u=>`  <url><loc>${SITE}${u}</loc><lastmod>${by[u.slice(5,-1)]?.date||EDITED}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 const llms = read('llms.txt').replace(/\n## Sailing guides\n[\s\S]*?(?=\n## )/,'');
 fs.writeFileSync('llms.txt',llms.replace('\n## Reviews\n',`\n## Sailing guides\n\n${posts.map(p=>`- [${p.h1}](${SITE}blog/${p.slug}/): ${p.desc}`).join('\n')}\n\n## Reviews\n`).replace(/\n{3,}/g,'\n\n'));
 for (const p of posts) { if (p.title.length>60) console.log('long title',p.title.length,p.slug); if (p.desc.length>160||p.desc.length<110) console.log('description length',p.desc.length,p.slug); }

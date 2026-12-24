@@ -1,8 +1,8 @@
 title: Sailing Kvarner: Krk, Lošinj and Rab in 7 Days
 h1: Sailing Kvarner: Krk, Lošinj and Rab in a week
 desc: A one-week Kvarner sailing route from Punat on Krk: Lošinj, Ilovik, Rab and Baška, with distances, what to see, and how to plan around the bura.
-image: crew-small
-alt: Friends laughing together on the deck of a sailing yacht
+image: paddleboard
+alt: Swimmers around a paddleboard in clear turquoise water
 card: Kvarner
 related: croatia-winds-bura-jugo-maestral, sailing-istria-itinerary, kornati-sailing-guide
 

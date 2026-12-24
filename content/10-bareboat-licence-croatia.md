@@ -1,8 +1,8 @@
 title: Bareboat Charter Licence for Croatia: What You Need
 h1: Which licence do you need for a bareboat charter in Croatia?
 desc: Which sailing licences Croatia accepts for bareboat charter, whether you need a VHF certificate, and the paperwork to sort out before you book your boat.
-image: open-sea
-alt: Sailing yacht on open water in evening light
+image: lighthouse-1600
+alt: Two sailing boats beside the lighthouse islet of Pločica
 card: Licences
 related: bareboat-or-skippered-croatia, sailing-itinerary-split-7-days, sailing-croatia-local-contacts
 

@@ -152,7 +152,7 @@ new IntersectionObserver((seen,watch)=>{
 /* ---- Photos and cards settle in as they are reached ---- */
 if (!still) {
   const arrive = new IntersectionObserver(seen=>seen.forEach(e=>{ if (e.isIntersecting || e.boundingClientRect.top<0) { e.target.classList.add('in'); arrive.unobserve(e.target); } }),{threshold:.12});
-  document.querySelectorAll('.asks img,.band,.tiers article,.cards blockquote,.sum img').forEach(e=>{ e.classList.add('wait'); arrive.observe(e); });
+  document.querySelectorAll('.asks img,.band,.tiers article,.cards blockquote,.sum img,.us img').forEach(e=>{ e.classList.add('wait'); arrive.observe(e); });
 }
 
 /* ---- Phone price button: shown between the hero and the inquiry form ---- */

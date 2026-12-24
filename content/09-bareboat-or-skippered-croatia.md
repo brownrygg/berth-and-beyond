@@ -1,8 +1,8 @@
 title: Bareboat or Skippered Charter in Croatia?
 h1: Bareboat, skippered, or somewhere in between?
 desc: Bareboat or skippered yacht charter in Croatia? Compare cost, space, freedom and stress, plus a third option: your own boat with a captain on call.
-image: helm
-alt: Hands on the wheel of a sailing yacht near a rocky island
+image: plocica
+alt: Two boats at anchor beside the islet of Pločica
 card: Bareboat or skipper
 related: bareboat-licence-croatia, sailing-croatia-local-contacts, book-berth-croatia-summer
 

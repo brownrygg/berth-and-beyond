@@ -1,8 +1,8 @@
 title: Sailing Istria: A 7-Day Route From Pula
 h1: Sailing Istria: a 7-day route from Pula
 desc: A one-week sailing route along Istria's west coast from Pula: Brijuni, Rovinj, Poreč, Novigrad and Vrsar, with distances, food stops and wind advice.
-image: crew-small
-alt: Friends laughing together on the deck of a sailing yacht
+image: paddleboard
+alt: Swimmers around a paddleboard in clear turquoise water
 card: Istria
 related: sailing-kvarner-itinerary, croatia-winds-bura-jugo-maestral, book-berth-croatia-summer
 

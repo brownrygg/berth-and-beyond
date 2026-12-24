@@ -1,8 +1,8 @@
 title: Dubrovnik Sailing Itinerary: Mljet and Lastovo
 h1: Sailing from Dubrovnik: Mljet, Korčula and Lastovo
 desc: A 7-day sailing route from Dubrovnik through the Elaphiti islands, Mljet, Korčula and Lastovo, with 2026 park fees, distances and a plan for jugo.
-image: couple
-alt: Couple laughing on the bow of a sailing yacht
+image: islets-1600
+alt: Sailing yachts between two rocky islets off Mljet
 card: Dubrovnik
 related: quiet-anchorages-croatia, sailing-itinerary-split-7-days, croatia-winds-bura-jugo-maestral
 

@@ -1,8 +1,8 @@
 title: Croatia Sailing Winds: Bura, Jugo and Maestral
 h1: Bura, jugo and maestral: Croatia's winds for sailors
 desc: What bura, jugo, maestral and nevera mean for a bareboat week in Croatia: the warning signs, where each one is worst, and how to change your plan.
-image: open-sea
-alt: Sailing yacht on open water in evening light
+image: catamaran
+alt: Catamaran alone on dark blue open water
 card: Read the wind
 related: quiet-anchorages-croatia, sailing-kvarner-itinerary, sailing-croatia-local-contacts
 

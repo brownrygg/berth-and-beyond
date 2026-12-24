@@ -1,8 +1,8 @@
 title: Kornati Sailing Guide: Tickets, Moorings, Route
 h1: Sailing the Kornati islands: tickets, moorings and a route
 desc: Plan a Kornati sailing trip: 2026 park ticket prices, mooring rules, where to stay, how to avoid the late-afternoon rush, and a 7-day route from Biograd.
-image: tier-cove
-alt: Yacht at anchor in a small rocky cove with clear turquoise water
+image: catamaran
+alt: Catamaran alone on dark blue open water
 card: Kornati
 related: konobas-with-moorings-croatia, croatia-winds-bura-jugo-maestral, quiet-anchorages-croatia
 

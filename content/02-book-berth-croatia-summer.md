@@ -1,8 +1,8 @@
 title: How to Book a Berth in Croatia in July and August
 h1: How to book a berth in Croatia in high season
 desc: Marinas, town quays, buoy fields and restaurant jetties: how to secure a berth in Croatia in July and August, when to call, and what to do if it's full.
-image: tier-yacht
-alt: Sailing yacht moored in clear water close to shore
+image: korcula
+alt: Yachts in the marina beside Korčula old town
 card: Book a berth
 related: sailing-croatia-local-contacts, konobas-with-moorings-croatia, quiet-anchorages-croatia
 
@@ -59,7 +59,7 @@ National and nature parks charge separately. On Mljet, for example, the 2026 tic
 2. **Check what the wind is doing overnight,** not only now. A bay that is calm at five can be miserable at two.
 3. **Decide while there is light.** Have your plan B chosen before you reach plan A.
 
-This is the part we do for crews. On [Voyage Support](../#packages) you have a named contact for the marinas and buoy fields on your route. On Full Service, we reserve every night for you.
+This is the part we do for crews. On [Voyage Support](../#packages) you have a named contact for the marinas and buoy fields on your route. If a marina is full, we give you a plan B. On Full Service, we reserve berths in advance where feasible.
 
 ## FAQ
 
